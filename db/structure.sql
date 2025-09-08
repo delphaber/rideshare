@@ -1,3 +1,8 @@
+\restrict oO7CUp7XpURlyTReaLFu19vkcASpwmPmqgAXsfiZuAJxlJHudxr6l1SStMoQgmN
+
+-- Dumped from database version 16.10 (Homebrew)
+-- Dumped by pg_dump version 16.10 (Homebrew)
+
 SET statement_timeout = 0;
 SET lock_timeout = 0;
 SET idle_in_transaction_session_timeout = 0;
@@ -772,6 +777,8 @@ ALTER TABLE ONLY rideshare.trip_requests
 --
 -- PostgreSQL database dump complete
 --
+
+\unrestrict oO7CUp7XpURlyTReaLFu19vkcASpwmPmqgAXsfiZuAJxlJHudxr6l1SStMoQgmN
 
 SET search_path TO rideshare;
 
